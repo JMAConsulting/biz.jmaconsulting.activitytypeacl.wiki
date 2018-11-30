@@ -1,4 +1,6 @@
-In order to restrict roles to the respective Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control). You will see a list of activities, each having view/add/edit/delete permissions. Use the check boxes on the right to enable/disable permissions for the respective roles.
+In order to restrict roles to the respective Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control), then click on the link for Access Control for Drupal/WordPress/Joomla/Backdrop. 
+
+You will see a list of activities, each having view/add/edit/delete permissions. Use the check boxes on the right to enable/disable permissions for the respective roles.
 
 ![image](https://raw.githubusercontent.com/JMAConsulting/biz.jmaconsulting.activitytypeacl/master/images/actperms.png)
 
