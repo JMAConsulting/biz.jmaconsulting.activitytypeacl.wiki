@@ -1,15 +1,21 @@
-In order to restrict roles to the respective Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control), then click on the link for Access Control for Drupal/WordPress/Joomla/Backdrop. 
+After the extension is enabled, it is necessary to enable permissions by Activity Type for all appropriate user Roles using your content management system's permission system. This system is a bit different for Drupal, WordPress, Joomla and Backdrop. NB: **No roles have any permissions for any activities by default.** So until you configure access, users won't be able to do anything with Activities.
 
-You will see a list of activities, each having view/add/edit/delete permissions. Use the check boxes on the right to enable/disable permissions for the respective roles.
+In order to enable / restrict permissions for roles to the available Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control), then click on the link for Access Control for Drupal/WordPress/Joomla/Backdrop. 
+
+Scroll down to the section with permissions for CiviCRM. You will see a list of permissions to view/add/edit/delete for each Activity Type. Use the check boxes on the right to enable/disable permissions for the respective roles.
 
 ![image](https://raw.githubusercontent.com/JMAConsulting/biz.jmaconsulting.activitytypeacl/master/images/actperms.png)
 
-**No roles have any permissions for any activities by default**
+In more detail:
 
-1. To restrict an individual to only viewing activity results in searches, reports, activities on the contact summary tab and the dashboard, the role must have the **view activities of type [Activity Type]** permission enabled.
+1. To allow a user with a particular role to view activities of any specific [Activity Type] in results in searches, reports, activities on the contact summary tab and the dashboard, that role must have the **view activities of type [Activity Type]** permission enabled.
 
-2. To restrict an individual to creating only certain activities of a particular type, the role must have the **add activities of type [Activity Type]** permission enabled.
+2. To allow a user with a particular role to create activities of any specific [Activity Type], that role must have the **add activities of type [Activity Type]** permission enabled.
 
-3. To restrict an individual to editing only certain activities of a particular type, the role must have the **edit activities of type [Activity Type]** permission enabled.
+3. To allow a user with a particular role to edit activities of any specific [Activity Type], that role must have the **edit activities of type [Activity Type]** permission enabled.
 
-4. To restrict an individual to deleting only certain activities of a particular type, the role must have the **delete activities of type [Activity Type]** permission enabled.
+4. To allow a user with a particular role to delete activities of any specific [Activity Type], that role must have the **delete activities of type [Activity Type]** permission enabled.
+
+To prevent users from making use of a specific permission, such as updating "Custom Activity Type 1" activities, none of their roles should have that permission. 
+
+In general, you'll likely want to enable enable the same permissions for all but a few Activity Types.
