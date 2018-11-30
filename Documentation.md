@@ -6,6 +6,10 @@ Scroll down to the section with permissions for CiviCRM. You will see a list of 
 
 ![image](https://raw.githubusercontent.com/JMAConsulting/biz.jmaconsulting.activitytypeacl/master/images/actperms.png)
 
+To prevent users from making use of a specific permission, such as updating "Custom Activity Type 1" activities, none of their roles should have that permission. 
+
+To prevent a role from interacting at all with a single Activity Type, enable all the permissions for all of the other types.
+
 In more detail:
 
 1. To allow a user with a particular role to view activities of any specific [Activity Type] in results in searches, reports, activities on the contact summary tab and the dashboard, that role must have the **view activities of type [Activity Type]** permission enabled.
@@ -15,7 +19,3 @@ In more detail:
 3. To allow a user with a particular role to edit activities of any specific [Activity Type], that role must have the **edit activities of type [Activity Type]** permission enabled.
 
 4. To allow a user with a particular role to delete activities of any specific [Activity Type], that role must have the **delete activities of type [Activity Type]** permission enabled.
-
-To prevent users from making use of a specific permission, such as updating "Custom Activity Type 1" activities, none of their roles should have that permission. 
-
-In general, you'll likely want to enable enable the same permissions for all but a few Activity Types.
