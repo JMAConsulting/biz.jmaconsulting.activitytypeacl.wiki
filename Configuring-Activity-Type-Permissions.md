@@ -2,7 +2,7 @@ After the extension is enabled, it is necessary to enable permissions by Activit
 
 NB: **No roles have any permissions for any activities by default.** So until you configure access, users won't be able to do anything with Activities.
 
-In order to enable / restrict permissions for roles to the available Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control), then click on the link for Access Control for Drupal/WordPress/Joomla/Backdrop. 
+In order to enable / restrict permissions for roles to the available Activity Types, navigate to your CMS's permissions page, for example via Administer > Users and Permissions > Permissions (Access Control), then clicking on the link for Drupal/WordPress/Joomla/Backdrop Access Control. 
 
 Scroll down to the section with permissions for CiviCRM. You will see a list of permissions to view/add/edit/delete for each Activity Type. Use the check boxes on the right to enable/disable permissions for the respective roles.
 
