@@ -1,4 +1,6 @@
-After the extension is enabled, it is necessary to enable permissions by Activity Type for all appropriate user Roles using your content management system's permission system. This system is a bit different for Drupal, WordPress, Joomla and Backdrop. NB: **No roles have any permissions for any activities by default.** So until you configure access, users won't be able to do anything with Activities.
+After the extension is enabled, it is necessary to enable permissions by Activity Type for all appropriate user Roles using your content management system's permission system. This system is a bit different for Drupal, WordPress, Joomla and Backdrop. 
+
+NB: **No roles have any permissions for any activities by default.** So until you configure access, users won't be able to do anything with Activities.
 
 In order to enable / restrict permissions for roles to the available Activity Types, navigate to your CMS's permissions page, or Administer > Users and Permissions > Permissions (Access Control), then click on the link for Access Control for Drupal/WordPress/Joomla/Backdrop. 
 
